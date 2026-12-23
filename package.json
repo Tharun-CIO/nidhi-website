@@ -1,0 +1,22 @@
+{
+  "name": "nidhi-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types --no-warnings node_modules/vite/bin/vite.js",
+    "build": "node --experimental-strip-types --no-warnings node_modules/vite/bin/vite.js build",
+    "preview": "node --experimental-strip-types --no-warnings node_modules/vite/bin/vite.js preview",
+    "check": "node --experimental-strip-types --no-warnings check-site.ts check"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-latin": "^5.3.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

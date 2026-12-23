@@ -1,0 +1,7 @@
+node_modules/
+dist/
+installers/
+check/
+*.log
+.DS_Store
+.env*
